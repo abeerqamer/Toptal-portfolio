@@ -1,0 +1,6 @@
+{
+  "name": "Trancheo Case Study Studio",
+  "description": "Downloadable portfolio cover and UX case study presentation slides for Trancheo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
